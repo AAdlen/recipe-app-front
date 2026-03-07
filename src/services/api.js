@@ -1,7 +1,7 @@
 import axios from "axios"
 import { useEffect, useState } from "react"
 
-const apiUrl = `http://192.168.1.28:3000/recipes`;
+const apiUrl = `http://localhost:3000/recipes`;
 
 const getData = (url) => {
 
